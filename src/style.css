@@ -110,4 +110,117 @@ body:has(#darkmode-toggle:checked) {
     0 0 50px #000000;
 }
 
+.bee-game-dialog {
+   width: min(420px, calc(100vw - 36px));
+   max-width: none;
+   padding: 0;
+   border: 0;
+   border-radius: 22px;
+   background: transparent;
+   color: #493820;
+   box-shadow: 0 18px 55px rgba(56, 39, 13, 0.3);
+}
+
+.bee-game-dialog::backdrop {
+   background: rgba(36, 31, 22, 0.55);
+   backdrop-filter: blur(3px);
+}
+
+.bee-game-panel {
+   padding: 22px;
+   border: 3px solid #f3ca69;
+   border-radius: inherit;
+   background: #fff9e9;
+}
+
+.bee-game-header {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 12px;
+}
+
+.bee-game-header h2 {
+   margin: 0;
+   color: #795317;
+   font-size: 1.7rem;
+}
+
+.bee-game-close,
+.bee-game-restart {
+   border: 0;
+   border-radius: 999px;
+   cursor: pointer;
+   font: inherit;
+}
+
+.bee-game-close {
+   width: 36px;
+   height: 36px;
+   background: #f5e6c6;
+   color: #63451c;
+   font-size: 1.5rem;
+   line-height: 1;
+}
+
+.bee-game-instructions {
+   margin: 8px 0 14px;
+}
+
+.bee-game-stats {
+   display: flex;
+   justify-content: space-between;
+   margin-bottom: 8px;
+   color: #654a20;
+}
+
+.bee-game-arena {
+   position: relative;
+   height: 210px;
+   overflow: hidden;
+   border: 2px dashed #e5bd60;
+   border-radius: 14px;
+   background: linear-gradient(145deg, #fff4d2, #f8e5a9);
+}
+
+.bee-game-target {
+   position: absolute;
+   width: 48px;
+   height: 48px;
+   padding: 0;
+   border: 0;
+   border-radius: 50%;
+   background: transparent;
+   cursor: pointer;
+   font-size: 2rem;
+   line-height: 1;
+   touch-action: manipulation;
+}
+
+.bee-game-target:focus-visible,
+.bee-game-close:focus-visible,
+.bee-game-restart:focus-visible {
+   outline: 3px solid #9a6b1f;
+   outline-offset: 3px;
+}
+
+.bee-game-message {
+   min-height: 1.5em;
+   margin: 12px 0;
+   text-align: center;
+}
+
+.bee-game-restart {
+   display: block;
+   margin: 0 auto;
+   padding: 9px 18px;
+   background: #f2c55f;
+   color: #493820;
+   font-weight: 600;
+}
+
+.bee-game-restart[hidden],
+.bee-game-target[hidden] {
+   display: none;
+}
 
