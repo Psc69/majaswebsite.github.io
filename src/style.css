@@ -224,3 +224,24 @@ body:has(#darkmode-toggle:checked) {
    display: none;
 }
 
+.site-credits {
+   max-width: 900px;
+   margin: 20px auto;
+   padding: 0 16px 20px;
+   color: #493820;
+   font-size: 0.9rem;
+   line-height: 1.6;
+   text-align: center;
+}
+
+.site-credits a {
+   color: #795317;
+}
+
+body:has(#darkmode-toggle:checked) .site-credits {
+   color: #f2efde;
+}
+
+body:has(#darkmode-toggle:checked) .site-credits a {
+   color: #f3ca69;
+}
