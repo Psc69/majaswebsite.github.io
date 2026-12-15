@@ -5,8 +5,8 @@
 ## 3rd: Ich hoffe Maja magt es :P
 
 # mini update (6 monaten später....)
-## Mein code ist so ahh (ich wusste wirklich nicht was ich mache), ich würde es ohne ein bissle chat nichts schaffen fr.
-## Das ist ein WUNDERRR wie das iwi funktioniert
+## Mein code ist so ahh (ich wusste wirklich nicht was ich mache), ich würde es ohne ein bissle chat nichts schaffen fr.Eeifn enf ein WUNDERRR
+
 ## Update:
 ### - Mini Game reingepackt
 ### - Statt normale modelle, Minecraft modelle hinzugefügt....
