@@ -196,19 +196,19 @@ function init() {
       dialog.innerHTML = `
          <section class="bee-game-panel" aria-labelledby="bee-game-title">
             <header class="bee-game-header">
-               <h2 id="bee-game-title">Bee Catch!</h2>
+               <h2 id="bee-game-title">Bienen CATCH!</h2>
                <button class="bee-game-close" type="button" aria-label="Close game">×</button>
             </header>
-            <p class="bee-game-instructions">Catch as many bees as you can before time runs out!</p>
+            <p class="bee-game-instructions">Fange so viele Biene wie du kannst!!1!</p>
             <div class="bee-game-stats">
-               <span>Score: <strong class="bee-game-score">0</strong></span>
-               <span>Time: <strong class="bee-game-time">15</strong>s</span>
+               <span>Punkte: <strong class="bee-game-score">0</strong></span>
+               <span>Zeit: <strong class="bee-game-time">15</strong>s</span>
             </div>
             <div class="bee-game-arena">
-               <button class="bee-game-target" type="button" aria-label="Catch the bee" hidden>🐝</button>
+               <button class="bee-game-target" type="button" aria-label="Catch the bee!" hidden>🐝</button>
             </div>
-            <p class="bee-game-message" aria-live="polite">Ready? Catch the bee!</p>
-            <button class="bee-game-restart" type="button" hidden>Play again</button>
+            <p class="bee-game-message" aria-live="polite">Bereit?</p>
+            <button class="bee-game-restart" type="button" hidden>Spiel nochmal?</button>
          </section>
       `;
 
@@ -237,7 +237,7 @@ function init() {
          isPlaying = true;
          scoreDisplay.textContent = score;
          timeDisplay.textContent = secondsLeft;
-         message.textContent = 'Go! Catch the bees!';
+         message.textContent = 'Niemand schafft 35 Punkte frs...';
          restartButton.hidden = true;
          target.hidden = false;
          moveTarget();
@@ -249,7 +249,7 @@ function init() {
                window.clearInterval(timer);
                isPlaying = false;
                target.hidden = true;
-               message.textContent = `Time's up! You caught ${score} ${score === 1 ? 'bee' : 'bees'}!`;
+               message.innerHTML = `Zeit ist um! Du hast ${score} ${score === 1 ? 'Biene' : 'Bienen'}!<br>${score >= 35 ? 'Du hast es frs geschafft :o' : 'Ich wusste du schaffst es nicht....'}`;
                restartButton.hidden = false;
             }
          }, 1000);
